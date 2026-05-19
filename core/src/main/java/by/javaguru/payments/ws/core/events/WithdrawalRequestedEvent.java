@@ -3,17 +3,18 @@ package by.javaguru.payments.ws.core.events;
 import java.math.BigDecimal;
 
 public class WithdrawalRequestedEvent {
+
     private String senderId;
-    private String recepientId;
+    private String recipientId;
     private BigDecimal amount;
 
     public WithdrawalRequestedEvent() {
 
     }
 
-    public WithdrawalRequestedEvent(String senderId, String recepientId, BigDecimal amount) {
+    public WithdrawalRequestedEvent(String senderId, String recipientId, BigDecimal amount) {
         this.senderId = senderId;
-        this.recepientId = recepientId;
+        this.recipientId = recipientId;
         this.amount = amount;
     }
 
@@ -21,8 +22,8 @@ public class WithdrawalRequestedEvent {
         return senderId;
     }
 
-    public String getRecepientId() {
-        return recepientId;
+    public String getRecipientId() {
+        return recipientId;
     }
 
     public BigDecimal getAmount() {
@@ -33,8 +34,8 @@ public class WithdrawalRequestedEvent {
         this.senderId = senderId;
     }
 
-    public void setRecepientId(String recepientId) {
-        this.recepientId = recepientId;
+    public void setRecipientId(String recipientId) {
+        this.recipientId = recipientId;
     }
 
     public void setAmount(BigDecimal amount) {
